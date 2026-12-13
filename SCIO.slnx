@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SCIO.API/SCIO.API.csproj" />
+    <Project Path="src/SCIO.Application/SCIO.Application.csproj" />
+    <Project Path="src/SCIO.Domain/SCIO.Domain.csproj" />
+    <Project Path="src/SCIO.Infrastructure/SCIO.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SCIO.Tests/SCIO.Tests.csproj" />
+  </Folder>
+</Solution>
