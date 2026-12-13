@@ -1,4 +1,4 @@
-# SCIO — Sistema de Comparação Inteligente de Orçamentos
+# SCIO - Sistema de Comparação Inteligente de Orçamentos
 
 Projeto acadêmico da disciplina **Clean Code e Padrões de Projeto**, desenvolvido em C# com .NET 10.
 
